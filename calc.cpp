@@ -1,0 +1,10 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    double length, width;
+    cout << "Enter length and width of rectangle: ";
+    cin >> length >> width;
+    cout << "Area = " << length * width << endl;
+    return 0;
+}
